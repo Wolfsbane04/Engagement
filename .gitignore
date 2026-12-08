@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 
 node_modules/
 dist/
 .env
 .env.local
 .DS_Store
+=======
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+>>>>>>> 1c32e2d1e98fbfe75df60d91de8d253a01ffc232
