@@ -1,5 +1,6 @@
-# Dependencies
-node_modules/
 
-# Production build
+node_modules/
 dist/
+.env
+.env.local
+.DS_Store
